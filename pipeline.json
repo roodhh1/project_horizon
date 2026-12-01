@@ -4199,7 +4199,7 @@
       "app": {
         "stage": "in-process",
         "since": "2026-11-25",
-        "note": "Recruiter screen w/ Mairead O'Connor Wed 11/25 10-10:30am PT (Zoom). Naheil messaged 11/3."
+        "note": "Recruiter screen w/ Mairead O'Connor done 11/25. Awaiting next step (no email since). Alan D'Souza (ex-Credit Karma) in the process."
       },
       "status": {
         "live": true,
@@ -4645,9 +4645,9 @@
       "url": "",
       "note": "Contract via Alex Zhou; bridge until next FT role. Targeting early-Dec start.",
       "app": {
-        "stage": "in-process",
-        "since": "2026-11-13",
-        "note": "Agreed terms with Alex 11/12; chose Active Experts option 11/13. Waiting on Intuit to finalize."
+        "stage": "closed",
+        "since": "2026-11-25",
+        "note": "Fell through 11/25: Intuit HR did not allow rehire."
       },
       "status": {
         "live": true,
@@ -4732,6 +4732,38 @@
       "pinned": true,
       "source": "LinkedIn sweep 11/23",
       "discovered": "2026-11-23",
+      "isNew": true
+    },
+    {
+      "co": "Atlassian",
+      "role": "Head of Data Science",
+      "loc": "San Francisco, CA (remote-friendly)",
+      "url": "https://www.linkedin.com/jobs/view/4496793126",
+      "note": "Leads org of DS + DS managers; product strategy, experimentation, forecasting, product metrics. 10+ yrs, 2+ yrs managing managers (confirm fit), SaaS a plus. 52 applicants.",
+      "app": {
+        "stage": "applied",
+        "since": "2026-12-01",
+        "note": "Applied 12/1 via referral link (Sam Ugulava referred first)."
+      },
+      "status": {
+        "live": true,
+        "v": "In Process"
+      },
+      "referral": {
+        "level": "direct",
+        "text": "<b>Samantha Ugulava</b> (friend) submitted referral 12/1"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 7.8,
+      "domain": 3,
+      "comp": "$272-355K base",
+      "compFit": null,
+      "tier": "Public B2B SaaS",
+      "pinned": true,
+      "source": "LinkedIn sweep 12/1",
+      "discovered": "2026-12-01",
       "isNew": true
     }
   ],
