@@ -4199,11 +4199,11 @@
       "app": {
         "stage": "in-process",
         "since": "2026-11-25",
-        "note": "Recruiter screen w/ Mairead O'Connor done 11/25. Awaiting next step (no email since). Alan D'Souza (ex-Credit Karma) in the process."
+        "note": "Recruiter screen w/ Mairead O'Connor done 11/25; she said Alan D'Souza (ex-Credit Karma) would reach out early the week of 12/1. No contact yet. 12/3: Rodrigo emailed Mairead a check-in on next steps. If silent by ~12/9, nudge again or ping Naheil."
       },
       "status": {
         "live": true,
-        "v": "Applied"
+        "v": "Recruiter screen done - followed up 12/3"
       },
       "referral": {
         "level": "warm",
@@ -4764,6 +4764,70 @@
       "pinned": true,
       "source": "LinkedIn sweep 12/1",
       "discovered": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "co": "DoorDash",
+      "role": "Director, Analytics - Consumer Growth",
+      "loc": "SF / Sunnyvale",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8392790",
+      "note": "Lead Consumer Growth analytics: login/new-user experience, acquisition, activation, retention, experimentation. 10+ yrs. Posted ~12/1. Core lane (growth + lifecycle + experimentation). Note: DoorDash Director New Verticals rejected 7/20; 2 CX apps still pending - pick ONE DoorDash director target to push.",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-03",
+        "note": "Referral first (Ethan Zhu / Reema Garewal; Randy Crooks on Consumer Growth)."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "warm",
+        "text": "<b>Ethan Zhu</b> (Director DS & Analytics @ DoorDash) or <b>Reema Garewal</b> (ex-Intuit); team contact <b>Randy Crooks</b> (Consumer Growth, 2nd) - linkedin.com/in/randy-crooks"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 9.0,
+      "domain": 4,
+      "comp": "$255-375K",
+      "compFit": null,
+      "tier": "Public - local commerce (consumer growth)",
+      "pinned": true,
+      "source": "12/3 sweep",
+      "discovered": "2026-12-03",
+      "isNew": true
+    },
+    {
+      "co": "Affirm",
+      "role": "Analytics Manager, Full Stack (Affirm Marketplace)",
+      "loc": "SF / Remote US",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8039111003",
+      "note": "Risk & Analytics team, Affirm Marketplace (two-sided consumer/merchant DTC shopping platform). 5+ yrs. Manager-level step-down; base below run-rate. Fintech + marketplace growth.",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-03",
+        "note": "Referral first. Optional - step-down level."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "<b>Ramana Nareddy</b> (Director, Analytics @ Affirm, 2nd) - linkedin.com/in/rnareddy; <b>Aastha</b> (Growth Analytics @ Affirm) - linkedin.com/in/aastha-19236779"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 7.0,
+      "domain": 4,
+      "comp": "$220-280K base",
+      "compFit": null,
+      "tier": "Public - fintech (BNPL)",
+      "pinned": true,
+      "source": "12/3 sweep",
+      "discovered": "2026-12-03",
       "isNew": true
     }
   ],
