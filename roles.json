@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-07",
   "roles": [
     {
       "co": "Mercury",
@@ -73,7 +73,7 @@
       },
       "status": {
         "live": true,
-        "v": "Careers page · checked 2026-12-06"
+        "v": "Careers page · checked 2026-12-07"
       },
       "referral": {
         "level": "bridge",
@@ -115,7 +115,7 @@
       },
       "status": {
         "live": false,
-        "v": "LinkedIn: closed · checked 2026-12-03 (recheck failed 2026-12-04) (recheck failed 2026-12-05) (recheck failed 2026-12-06)"
+        "v": "LinkedIn: closed · checked 2026-12-07"
       },
       "referral": {
         "level": "bridge",
@@ -679,7 +679,7 @@
       },
       "status": {
         "live": false,
-        "v": "Not on board · checked 2026-12-06"
+        "v": "Not on board · checked 2026-12-07"
       },
       "referral": {
         "level": "bridge",
@@ -717,7 +717,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -749,7 +749,7 @@
       },
       "status": {
         "live": false,
-        "v": "Not on board · checked 2026-12-06"
+        "v": "Not on board · checked 2026-12-07"
       },
       "referral": {
         "level": "bridge",
@@ -787,7 +787,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "bridge",
@@ -825,7 +825,7 @@
       },
       "status": {
         "live": false,
-        "v": "Not on board · checked 2026-12-06"
+        "v": "Not on board · checked 2026-12-07"
       },
       "referral": {
         "level": "bridge",
@@ -863,7 +863,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -895,7 +895,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -927,7 +927,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -959,7 +959,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -991,7 +991,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1023,7 +1023,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1094,7 +1094,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1126,7 +1126,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1158,7 +1158,7 @@
       },
       "status": {
         "live": false,
-        "v": "Not on board · checked 2026-12-06"
+        "v": "Not on board · checked 2026-12-07"
       },
       "referral": {
         "level": "bridge",
@@ -1196,7 +1196,7 @@
       },
       "status": {
         "live": false,
-        "v": "Not on board · checked 2026-12-06"
+        "v": "Not on board · checked 2026-12-07"
       },
       "referral": {
         "level": "bridge",
@@ -1234,7 +1234,7 @@
       },
       "status": {
         "live": false,
-        "v": "Not on board · checked 2026-12-06"
+        "v": "Not on board · checked 2026-12-07"
       },
       "referral": {
         "level": "bridge",
@@ -1272,7 +1272,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1304,7 +1304,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1386,7 +1386,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1457,7 +1457,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1489,7 +1489,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1521,7 +1521,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1592,7 +1592,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1624,7 +1624,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1656,7 +1656,7 @@
       },
       "status": {
         "live": false,
-        "v": "Not on board · checked 2026-12-06"
+        "v": "Not on board · checked 2026-12-07"
       },
       "referral": {
         "level": "bridge",
@@ -1694,7 +1694,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1726,7 +1726,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1794,7 +1794,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1826,7 +1826,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1858,7 +1858,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -1890,7 +1890,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -2394,7 +2394,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -2426,7 +2426,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -2627,7 +2627,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -2919,7 +2919,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -3197,7 +3197,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -3229,7 +3229,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-09-27 (recheck failed 2026-09-28) (recheck failed 2026-09-29) (recheck failed 2026-09-30) (recheck failed 2026-09-30) (recheck failed 2026-09-30) (recheck failed 2026-10-01) (recheck failed 2026-10-01) (recheck failed 2026-10-01) (recheck failed 2026-10-02) (recheck failed 2026-10-03) (recheck failed 2026-10-04) (recheck failed 2026-10-05) (recheck failed 2026-10-05) (recheck failed 2026-10-06) (recheck failed 2026-10-06) (recheck failed 2026-10-07) (recheck failed 2026-10-07) (recheck failed 2026-10-08) (recheck failed 2026-10-08) (recheck failed 2026-10-08) (recheck failed 2026-10-09) (recheck failed 2026-10-10) (recheck failed 2026-10-11) (recheck failed 2026-10-12) (recheck failed 2026-10-13) (recheck failed 2026-10-14) (recheck failed 2026-10-14) (recheck failed 2026-10-14) (recheck failed 2026-10-15) (recheck failed 2026-10-16) (recheck failed 2026-10-17) (recheck failed 2026-10-18) (recheck failed 2026-10-19) (recheck failed 2026-10-20) (recheck failed 2026-10-21) (recheck failed 2026-10-22) (recheck failed 2026-10-23) (recheck failed 2026-10-23) (recheck failed 2026-10-24) (recheck failed 2026-10-25) (recheck failed 2026-10-26) (recheck failed 2026-10-27) (recheck failed 2026-10-27) (recheck failed 2026-10-28) (recheck failed 2026-10-29) (recheck failed 2026-10-30) (recheck failed 2026-10-30) (recheck failed 2026-10-31) (recheck failed 2026-11-01) (recheck failed 2026-11-02) (recheck failed 2026-11-03) (recheck failed 2026-11-03) (recheck failed 2026-11-03) (recheck failed 2026-11-04) (recheck failed 2026-11-05) (recheck failed 2026-11-06) (recheck failed 2026-11-07) (recheck failed 2026-11-08) (recheck failed 2026-11-09) (recheck failed 2026-11-10) (recheck failed 2026-11-10) (recheck failed 2026-11-10) (recheck failed 2026-11-11) (recheck failed 2026-11-12) (recheck failed 2026-11-13) (recheck failed 2026-11-14) (recheck failed 2026-11-15) (recheck failed 2026-11-16) (recheck failed 2026-11-17) (recheck failed 2026-11-18) (recheck failed 2026-11-18) (recheck failed 2026-11-19) (recheck failed 2026-11-20) (recheck failed 2026-11-21) (recheck failed 2026-11-22) (recheck failed 2026-11-23) (recheck failed 2026-11-24) (recheck failed 2026-11-24) (recheck failed 2026-11-25) (recheck failed 2026-11-26) (recheck failed 2026-11-27) (recheck failed 2026-11-28) (recheck failed 2026-11-29) (recheck failed 2026-12-01) (recheck failed 2026-12-01) (recheck failed 2026-12-01) (recheck failed 2026-12-02) (recheck failed 2026-12-03) (recheck failed 2026-12-03) (recheck failed 2026-12-04) (recheck failed 2026-12-05) (recheck failed 2026-12-06)"
+        "v": "Board API · checked 2026-09-27 (recheck failed 2026-09-28) (recheck failed 2026-09-29) (recheck failed 2026-09-30) (recheck failed 2026-09-30) (recheck failed 2026-09-30) (recheck failed 2026-10-01) (recheck failed 2026-10-01) (recheck failed 2026-10-01) (recheck failed 2026-10-02) (recheck failed 2026-10-03) (recheck failed 2026-10-04) (recheck failed 2026-10-05) (recheck failed 2026-10-05) (recheck failed 2026-10-06) (recheck failed 2026-10-06) (recheck failed 2026-10-07) (recheck failed 2026-10-07) (recheck failed 2026-10-08) (recheck failed 2026-10-08) (recheck failed 2026-10-08) (recheck failed 2026-10-09) (recheck failed 2026-10-10) (recheck failed 2026-10-11) (recheck failed 2026-10-12) (recheck failed 2026-10-13) (recheck failed 2026-10-14) (recheck failed 2026-10-14) (recheck failed 2026-10-14) (recheck failed 2026-10-15) (recheck failed 2026-10-16) (recheck failed 2026-10-17) (recheck failed 2026-10-18) (recheck failed 2026-10-19) (recheck failed 2026-10-20) (recheck failed 2026-10-21) (recheck failed 2026-10-22) (recheck failed 2026-10-23) (recheck failed 2026-10-23) (recheck failed 2026-10-24) (recheck failed 2026-10-25) (recheck failed 2026-10-26) (recheck failed 2026-10-27) (recheck failed 2026-10-27) (recheck failed 2026-10-28) (recheck failed 2026-10-29) (recheck failed 2026-10-30) (recheck failed 2026-10-30) (recheck failed 2026-10-31) (recheck failed 2026-11-01) (recheck failed 2026-11-02) (recheck failed 2026-11-03) (recheck failed 2026-11-03) (recheck failed 2026-11-03) (recheck failed 2026-11-04) (recheck failed 2026-11-05) (recheck failed 2026-11-06) (recheck failed 2026-11-07) (recheck failed 2026-11-08) (recheck failed 2026-11-09) (recheck failed 2026-11-10) (recheck failed 2026-11-10) (recheck failed 2026-11-10) (recheck failed 2026-11-11) (recheck failed 2026-11-12) (recheck failed 2026-11-13) (recheck failed 2026-11-14) (recheck failed 2026-11-15) (recheck failed 2026-11-16) (recheck failed 2026-11-17) (recheck failed 2026-11-18) (recheck failed 2026-11-18) (recheck failed 2026-11-19) (recheck failed 2026-11-20) (recheck failed 2026-11-21) (recheck failed 2026-11-22) (recheck failed 2026-11-23) (recheck failed 2026-11-24) (recheck failed 2026-11-24) (recheck failed 2026-11-25) (recheck failed 2026-11-26) (recheck failed 2026-11-27) (recheck failed 2026-11-28) (recheck failed 2026-11-29) (recheck failed 2026-12-01) (recheck failed 2026-12-01) (recheck failed 2026-12-01) (recheck failed 2026-12-02) (recheck failed 2026-12-03) (recheck failed 2026-12-03) (recheck failed 2026-12-04) (recheck failed 2026-12-05) (recheck failed 2026-12-06) (recheck failed 2026-12-07)"
       },
       "referral": {
         "level": "pending",
@@ -3357,7 +3357,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -3692,7 +3692,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -3724,7 +3724,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -3849,7 +3849,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -3920,7 +3920,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -3952,7 +3952,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "direct",
@@ -3990,7 +3990,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -4061,7 +4061,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -4093,7 +4093,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -4164,7 +4164,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -4196,7 +4196,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -4267,7 +4267,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -4299,7 +4299,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -4907,7 +4907,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -4939,7 +4939,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -5055,7 +5055,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -5087,7 +5087,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -5407,7 +5407,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -5439,7 +5439,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -5627,7 +5627,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -5659,7 +5659,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -5691,7 +5691,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -5723,7 +5723,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6043,7 +6043,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6075,7 +6075,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6107,7 +6107,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6139,7 +6139,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6171,7 +6171,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6427,7 +6427,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6459,7 +6459,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6665,7 +6665,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6697,7 +6697,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6729,7 +6729,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6761,7 +6761,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6793,7 +6793,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6825,7 +6825,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6876,7 +6876,7 @@
       "app": {
         "stage": "in-process",
         "since": "2026-11-25",
-        "note": "Recruiter screen w/ Mairead O'Connor done 11/25; she said Alan D'Souza (ex-Credit Karma) would reach out early the week of 12/1. No contact yet. 12/3: Rodrigo emailed Mairead a check-in on next steps. If silent by ~12/9, nudge again or ping Naheil."
+        "note": "Recruiter screen w/ Mairead O'Connor done 11/25; she said Alan D'Souza (ex-Credit Karma) would reach out early the week of 12/1. No contact yet. 12/3: Rodrigo emailed Mairead a check-in on next steps. If silent by ~12/9, nudge again or ping Naheil. 12/7: still no reply from Mairead or Alan."
       },
       "status": {
         "live": true,
@@ -6953,7 +6953,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -6985,7 +6985,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7017,7 +7017,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7049,7 +7049,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7081,7 +7081,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7113,7 +7113,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7337,7 +7337,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7369,7 +7369,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7401,7 +7401,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7433,7 +7433,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7465,7 +7465,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7497,7 +7497,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7529,7 +7529,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7600,7 +7600,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7632,7 +7632,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7664,7 +7664,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7696,7 +7696,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7728,7 +7728,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7760,7 +7760,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -7984,7 +7984,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8016,7 +8016,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8048,7 +8048,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8080,7 +8080,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8112,7 +8112,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8144,7 +8144,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8176,7 +8176,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8279,7 +8279,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8311,7 +8311,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8343,7 +8343,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Live (closing? unconfirmed) · 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8375,7 +8375,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8407,7 +8407,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8471,7 +8471,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8535,7 +8535,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8567,7 +8567,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8599,7 +8599,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8631,7 +8631,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8663,7 +8663,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-06"
+        "v": "Board API · checked 2026-12-07"
       },
       "referral": {
         "level": "pending",
@@ -8672,6 +8672,102 @@
       "discovered": true,
       "isNew": true,
       "kind": "ds"
+    },
+    {
+      "co": "Harnham (recruiting agency)",
+      "role": "Director of Analytics (Marketing AI startup, client undisclosed)",
+      "loc": "SF Bay Area (3 days onsite)",
+      "url": "https://www.linkedin.com/jobs/view/4490973918/",
+      "note": "Agency post (George Ethell, Harnham). Well-funded AI-native martech startup, first Director of Analytics. Up to $300K base + equity. Marketing-analytics flavored - off core lane.",
+      "app": {
+        "stage": "applied",
+        "since": "2026-12-04",
+        "note": "Applied 12/4 via LinkedIn (confirmation received)."
+      },
+      "status": {
+        "live": true,
+        "v": "Applied"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "<b>George Ethell</b> (Harnham recruiter, job poster)"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 6.5,
+      "domain": 2,
+      "comp": "Up to $300K base + equity",
+      "compFit": null,
+      "tier": "Startup - AI martech (via agency)",
+      "pinned": true,
+      "source": "12/7 sweep",
+      "discovered": "2026-12-07",
+      "isNew": true
+    },
+    {
+      "co": "MongoDB",
+      "role": "Senior Director, Analytics",
+      "loc": "NYC / Remote US",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8439002",
+      "note": "Lead centralized analytics org: define product success metrics tied to company KPIs, coach analytics teams, exec reporting. Level step-up. B2B/PLG (Atlas).",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-07",
+        "note": "Referral first."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "<b>Rick Sarkar</b> (Sr Dir, Growth Product & Mktg Analytics @ MongoDB, 2nd) - linkedin.com/in/ricksarkar; <b>Mike Schoppmann</b> (Dir, Product & Tech Analytics, 2nd) - linkedin.com/in/mike-schoppmann-41272538"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 7.8,
+      "domain": 3,
+      "comp": "$159-312K",
+      "compFit": null,
+      "tier": "Public - database / dev platform",
+      "pinned": true,
+      "source": "12/7 sweep",
+      "discovered": "2026-12-07",
+      "isNew": true
+    },
+    {
+      "co": "Credit Genie",
+      "role": "Director of Product Analytics",
+      "loc": "New York, NY / Plymouth Meeting, PA",
+      "url": "https://www.linkedin.com/jobs/view/4497706950/",
+      "note": "Consumer fintech (cash advance, AI financial insights). Product analytics leadership. 8+ yrs. 25 applicants. Earlier Credit Genie 'Director of Analytics' req closed 9/30 - this is a new req. Comp not posted; confirm location/remote.",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-07",
+        "note": "Referral first. Confirm remote/relo before investing."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "<b>Zachary Weller</b> (Sr Dir Data Platform & Analytics @ Credit Genie, likely HM, 2nd) - linkedin.com/in/zachary-weller-a970879b; <b>Yun Li</b> (Sr Mgr Analytics, 2nd) - linkedin.com/in/yunlirose"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 7.5,
+      "domain": 4,
+      "comp": "Not posted",
+      "compFit": null,
+      "tier": "Private - consumer fintech",
+      "pinned": true,
+      "source": "12/7 sweep",
+      "discovered": "2026-12-07",
+      "isNew": true
     }
   ]
 }
