@@ -4199,7 +4199,7 @@
       "app": {
         "stage": "in-process",
         "since": "2026-11-25",
-        "note": "Recruiter screen w/ Mairead O'Connor done 11/25; she said Alan D'Souza (ex-Credit Karma) would reach out early the week of 12/1. No contact yet. 12/3: Rodrigo emailed Mairead a check-in on next steps. If silent by ~12/9, nudge again or ping Naheil."
+        "note": "Recruiter screen w/ Mairead O'Connor done 11/25; she said Alan D'Souza (ex-Credit Karma) would reach out early the week of 12/1. No contact yet. 12/3: Rodrigo emailed Mairead a check-in on next steps. If silent by ~12/9, nudge again or ping Naheil. 12/7: still no reply from Mairead or Alan."
       },
       "status": {
         "live": true,
@@ -4828,6 +4828,102 @@
       "pinned": true,
       "source": "12/3 sweep",
       "discovered": "2026-12-03",
+      "isNew": true
+    },
+    {
+      "co": "Harnham (recruiting agency)",
+      "role": "Director of Analytics (Marketing AI startup, client undisclosed)",
+      "loc": "SF Bay Area (3 days onsite)",
+      "url": "https://www.linkedin.com/jobs/view/4490973918/",
+      "note": "Agency post (George Ethell, Harnham). Well-funded AI-native martech startup, first Director of Analytics. Up to $300K base + equity. Marketing-analytics flavored - off core lane.",
+      "app": {
+        "stage": "applied",
+        "since": "2026-12-04",
+        "note": "Applied 12/4 via LinkedIn (confirmation received)."
+      },
+      "status": {
+        "live": true,
+        "v": "Applied"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "<b>George Ethell</b> (Harnham recruiter, job poster)"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 6.5,
+      "domain": 2,
+      "comp": "Up to $300K base + equity",
+      "compFit": null,
+      "tier": "Startup - AI martech (via agency)",
+      "pinned": true,
+      "source": "12/7 sweep",
+      "discovered": "2026-12-07",
+      "isNew": true
+    },
+    {
+      "co": "MongoDB",
+      "role": "Senior Director, Analytics",
+      "loc": "NYC / Remote US",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8439002",
+      "note": "Lead centralized analytics org: define product success metrics tied to company KPIs, coach analytics teams, exec reporting. Level step-up. B2B/PLG (Atlas).",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-07",
+        "note": "Referral first."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "<b>Rick Sarkar</b> (Sr Dir, Growth Product & Mktg Analytics @ MongoDB, 2nd) - linkedin.com/in/ricksarkar; <b>Mike Schoppmann</b> (Dir, Product & Tech Analytics, 2nd) - linkedin.com/in/mike-schoppmann-41272538"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 7.8,
+      "domain": 3,
+      "comp": "$159-312K",
+      "compFit": null,
+      "tier": "Public - database / dev platform",
+      "pinned": true,
+      "source": "12/7 sweep",
+      "discovered": "2026-12-07",
+      "isNew": true
+    },
+    {
+      "co": "Credit Genie",
+      "role": "Director of Product Analytics",
+      "loc": "New York, NY / Plymouth Meeting, PA",
+      "url": "https://www.linkedin.com/jobs/view/4497706950/",
+      "note": "Consumer fintech (cash advance, AI financial insights). Product analytics leadership. 8+ yrs. 25 applicants. Earlier Credit Genie 'Director of Analytics' req closed 9/30 - this is a new req. Comp not posted; confirm location/remote.",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-07",
+        "note": "Referral first. Confirm remote/relo before investing."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "<b>Zachary Weller</b> (Sr Dir Data Platform & Analytics @ Credit Genie, likely HM, 2nd) - linkedin.com/in/zachary-weller-a970879b; <b>Yun Li</b> (Sr Mgr Analytics, 2nd) - linkedin.com/in/yunlirose"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 7.5,
+      "domain": 4,
+      "comp": "Not posted",
+      "compFit": null,
+      "tier": "Private - consumer fintech",
+      "pinned": true,
+      "source": "12/7 sweep",
+      "discovered": "2026-12-07",
       "isNew": true
     }
   ],
