@@ -4197,13 +4197,13 @@
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922062002",
       "note": "Lead Product DS team of 6, report to Director DS; drive product impact + build merged DS function. 10+ yrs, 3+ managing. Lateral.",
       "app": {
-        "stage": "in-process",
-        "since": "2026-11-25",
-        "note": "Recruiter screen w/ Mairead O'Connor done 11/25; she said Alan D'Souza (ex-Credit Karma) would reach out early the week of 12/1. No contact yet. 12/3: Rodrigo emailed Mairead a check-in on next steps. If silent by ~12/9, nudge again or ping Naheil. 12/7: still no reply from Mairead or Alan."
+        "stage": "rejected",
+        "since": "2026-12-15",
+        "note": "Rejected 12/15 after recruiter screen (Mairead O'Connor email). HM (Alan D'Souza) never reached out after the 11/25 screen."
       },
       "status": {
         "live": true,
-        "v": "Recruiter screen done - followed up 12/3"
+        "v": "Rejected"
       },
       "referral": {
         "level": "warm",
@@ -4295,7 +4295,7 @@
       "app": {
         "stage": "to-apply",
         "since": "2026-11-07",
-        "note": "Referral first."
+        "note": "Referral first. 12/15: Sr Mgr req rejected after screen - a Director app now likely needs Naheil to vouch directly; low odds, decide whether to pursue."
       },
       "status": {
         "live": true,
@@ -4677,13 +4677,13 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8957556002?gh_jid=8957556002",
       "note": "Oversees EU Product Science (experimentation, metrics, rider/driver insights) + ML Eng (pricing, matching, ETAs). Asks 4+ yrs two-sided marketplace (gap), 10+ yrs, 5+ mgmt.",
       "app": {
-        "stage": "applied",
-        "since": "2026-11-21",
-        "note": "Applied 11/21 (Greenhouse)."
+        "stage": "rejected",
+        "since": "2026-12-14",
+        "note": "Rejected 12/14 (Greenhouse email). Applied cold 11/21."
       },
       "status": {
         "live": true,
-        "v": "In Process"
+        "v": "Rejected"
       },
       "referral": {
         "level": "none",
@@ -4924,6 +4924,134 @@
       "pinned": true,
       "source": "12/7 sweep",
       "discovered": "2026-12-07",
+      "isNew": true
+    },
+    {
+      "co": "Poshmark",
+      "role": "Sr. Director, Product Data Science (Head of DS)",
+      "loc": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500331056/",
+      "note": "Head of Product DS reporting to the CPO; 5 DS teams (US + India) across buyer/seller, trust, growth, platform. Causal inference, price elasticity, LTV, incentive design, experimentation standards = wedge. STRETCH: asks 15+ yrs and 7+ yrs leading, managing managers / 15+ org. <25 applicants (posted 12/14). Comp not posted.",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-15",
+        "note": "Referral first. Apply fast - under 25 applicants. Stretch on years; lead with org-building + monetization/experimentation."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "<b>Mahesh Pasupuleti</b> (VP ML & Data Infra @ Poshmark, 2nd) - linkedin.com/in/mpasupuleti; <b>Harish Balasundaram</b> (Sr Mgr Analytics, 2nd) - linkedin.com/in/harish-balasundaram"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 8.0,
+      "domain": 4,
+      "comp": "Not posted",
+      "compFit": null,
+      "tier": "Public sub (Naver) - marketplace",
+      "pinned": true,
+      "source": "12/15 sweep",
+      "discovered": "2026-12-15",
+      "isNew": true
+    },
+    {
+      "co": "Visa",
+      "role": "Director of Data Science",
+      "loc": "Foster City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502207629/",
+      "note": "Director, DS roadmap + AI/ML/GenAI adoption, lead DS team, global stakeholders. 10+ yrs (BA) / 8+ (adv degree). JD is generic - confirm which BU before investing. <25 applicants (posted 12/14).",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-15",
+        "note": "Referral first."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "No 1st-degree at Visa. <b>Rohit Dongaonkar</b> (Director DS, 2nd) - linkedin.com/in/rohit-dongaonkar; <b>Shrey Nautiyal</b> (DS Director, AI & DS Practice, 2nd) - linkedin.com/in/shrey-nautiyal-b1251476; <b>Shuang Xia</b> (DS Sr Director, 2nd) - linkedin.com/in/shuang-xia-a19ab269"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 7.6,
+      "domain": 4,
+      "comp": "$173-326K base",
+      "compFit": null,
+      "tier": "Public - payments",
+      "pinned": true,
+      "source": "12/15 sweep",
+      "discovered": "2026-12-15",
+      "isNew": true
+    },
+    {
+      "co": "Visa",
+      "role": "Senior Director, Data Science & Analytics (Global Data & AI)",
+      "loc": "Foster City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502271678/",
+      "note": "Leads DS + analytics \"internal consulting\" for assigned Visa BUs (BI, advanced analytics, AI) tied to Visa 2030 goals. 12+ yrs (BA) / 9+ with adv degree. 29 applicants. Comp clears the bar. Stretch on level; more consulting-shaped than product DS.",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-15",
+        "note": "Referral first. Pick ONE of the two Visa reqs to lead with (ask the referrer which team)."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "Same Visa paths as Director DS: <b>Shuang Xia</b> (DS Sr Director, 2nd) - linkedin.com/in/shuang-xia-a19ab269; <b>Rohit Dongaonkar</b> (Director DS, 2nd)"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 7.4,
+      "domain": 4,
+      "comp": "$240-420K base",
+      "compFit": null,
+      "tier": "Public - payments",
+      "pinned": true,
+      "source": "12/15 sweep",
+      "discovered": "2026-12-15",
+      "isNew": true
+    },
+    {
+      "co": "Faire",
+      "role": "Strategy & Analytics Director, Discovery",
+      "loc": "San Francisco, CA / New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4466120743/",
+      "note": "Director (not the Sr Director he skipped 10/7). Owns a cross-functional Discovery pod: search, recs, helping retailers pick best-selling inventory. 10+ yrs product/strategy analytics. 200+ applicants. Earlier Faire Experimentation Director app (8/4) still pending.",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-15",
+        "note": "Referral first."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "bridge",
+        "text": "<b>Gopal Nath</b> (Director, Strategy & Analytics @ Faire, ex-Uber, 2nd via Saurabh Kumar / sahithi visvanathan) - from 7/13 sweep"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 7.3,
+      "domain": 3,
+      "comp": "$237-326K base",
+      "compFit": null,
+      "tier": "Private - marketplace",
+      "pinned": true,
+      "source": "12/15 sweep",
+      "discovered": "2026-12-15",
       "isNew": true
     }
   ],
