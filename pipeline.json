@@ -4933,17 +4933,17 @@
       "url": "https://www.linkedin.com/jobs/view/4500331056/",
       "note": "Head of Product DS reporting to the CPO; 5 DS teams (US + India) across buyer/seller, trust, growth, platform. Causal inference, price elasticity, LTV, incentive design, experimentation standards = wedge. STRETCH: asks 15+ yrs and 7+ yrs leading, managing managers / 15+ org. <25 applicants (posted 12/14). Comp not posted.",
       "app": {
-        "stage": "to-apply",
+        "stage": "applied",
         "since": "2026-12-15",
-        "note": "Referral first. Apply fast - under 25 applicants. Stretch on years; lead with org-building + monetization/experimentation."
+        "note": "Applied 12/15 (before referral). Asking Thomas Qin (PM @ Poshmark, ex-CK colleague, 1st) to flag to recruiter/HM."
       },
       "status": {
         "live": true,
-        "v": "To apply - referral first"
+        "v": "Applied"
       },
       "referral": {
-        "level": "cold",
-        "text": "<b>Mahesh Pasupuleti</b> (VP ML & Data Infra @ Poshmark, 2nd) - linkedin.com/in/mpasupuleti; <b>Harish Balasundaram</b> (Sr Mgr Analytics, 2nd) - linkedin.com/in/harish-balasundaram"
+        "level": "warm",
+        "text": "<b>Thomas Qin</b> (Product @ Poshmark, ex-Credit Karma colleague, 1st) - linkedin.com/in/tnqin6 - asked to flag app 12/15; backups: <b>Mahesh Pasupuleti</b> (VP ML & Data Infra, 2nd), <b>Harish Balasundaram</b> (Sr Mgr Analytics, 2nd)"
       },
       "track": "domain",
       "trackLabel": "Domain-strong",
