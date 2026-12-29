@@ -5248,18 +5248,18 @@
     },
     {
       "co": "Russell Tobin (recruiting agency)",
-      "role": "Client role TBC",
-      "loc": "TBC",
+      "role": "Intuit (Credit Karma consumer) - Senior Data Scientist L3, IC contract",
+      "loc": "Remote (West Coast)",
       "url": "https://www.linkedin.com/messaging/",
-      "note": "Agency outreach via LinkedIn 12/28.",
+      "note": "Agency contract via Rajdeep Singh (Russell Tobin). Credit Karma consumer group, backfill; SQL pipelines + A/B testing; contract through Jul/Aug with possible extension. Earliest start Feb 1 (Intuit 6-month rehire cooldown from 7/31).",
       "app": {
-        "stage": "in-process",
+        "stage": "passed",
         "since": "2026-12-29",
-        "note": "Recruiter (Rajdeep Singh, Russell Tobin) call 12/29 9am PT on MS Teams; shortlisting deadline. Client/role TBC after call."
+        "note": "Screen 12/29: both sides agreed not to submit - level (IC L3) and rate (~$95/hr max vs ~$150/hr target) too low. Rajdeep to reach out for L5 IC or manager roles."
       },
       "status": {
         "live": true,
-        "v": "Recruiter screen 12/29"
+        "v": "Passed"
       },
       "referral": {
         "level": "none",
@@ -5270,7 +5270,7 @@
       "extraTrack": "",
       "score": 6.0,
       "domain": 3,
-      "comp": "TBC",
+      "comp": "$85-88/hr W-2 (stretch ~$95)",
       "compFit": null,
       "tier": "Agency",
       "pinned": true,
