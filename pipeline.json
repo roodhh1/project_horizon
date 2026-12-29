@@ -5405,6 +5405,38 @@
       "source": "12/29 sweep",
       "discovered": "2026-12-29",
       "isNew": true
+    },
+    {
+      "co": "SoFi",
+      "role": "Director, Student Lending Credit Risk",
+      "loc": "San Francisco, CA",
+      "url": "https://www.sofi.com/careers/job/?gh_jid=8244022003",
+      "note": "Credit risk leadership for SoFi student lending. Gap: asks 8+ yrs in a credit/lending business (his lending exposure: CK 5 Days Early, consumer lending analytics). Prior SoFi history: Sr Mgr DS (SIPS) process with recruiter Justin Grulke reached onsite in Sep 2026 before the req closed.",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-29",
+        "note": "Emailed Justin Grulke (SoFi Sr Technical Recruiter) 12/29 asking for fit view / consideration / intro to lead recruiter. Not applied yet: wait for Justin; if no reply, apply ~Jan 4."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - awaiting recruiter reply"
+      },
+      "referral": {
+        "level": "warm",
+        "text": "<b>Justin Grulke</b> (SoFi Sr Technical Recruiter; ran his Sep 2026 SIPS process) - emailed 12/29"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 7.6,
+      "domain": 4,
+      "comp": "$198-341K base",
+      "compFit": null,
+      "tier": "Public - consumer fintech",
+      "pinned": true,
+      "source": "LinkedIn alert 12/29",
+      "discovered": "2026-12-29",
+      "isNew": true
     }
   ],
   "overrides": {
