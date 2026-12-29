@@ -115,7 +115,7 @@
       },
       "status": {
         "live": false,
-        "v": "LinkedIn: closed · checked 2026-12-29 (recheck failed 2026-12-29)"
+        "v": "LinkedIn: closed · checked 2026-12-29 (recheck failed 2026-12-29) (recheck failed 2026-12-29)"
       },
       "referral": {
         "level": "bridge",
@@ -2877,7 +2877,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-09-27 (recheck failed 2026-09-28) (recheck failed 2026-09-29) (recheck failed 2026-09-30) (recheck failed 2026-09-30) (recheck failed 2026-09-30) (recheck failed 2026-10-01) (recheck failed 2026-10-01) (recheck failed 2026-10-01) (recheck failed 2026-10-02) (recheck failed 2026-10-03) (recheck failed 2026-10-04) (recheck failed 2026-10-05) (recheck failed 2026-10-05) (recheck failed 2026-10-06) (recheck failed 2026-10-06) (recheck failed 2026-10-07) (recheck failed 2026-10-07) (recheck failed 2026-10-08) (recheck failed 2026-10-08) (recheck failed 2026-10-08) (recheck failed 2026-10-09) (recheck failed 2026-10-10) (recheck failed 2026-10-11) (recheck failed 2026-10-12) (recheck failed 2026-10-13) (recheck failed 2026-10-14) (recheck failed 2026-10-14) (recheck failed 2026-10-14) (recheck failed 2026-10-15) (recheck failed 2026-10-16) (recheck failed 2026-10-17) (recheck failed 2026-10-18) (recheck failed 2026-10-19) (recheck failed 2026-10-20) (recheck failed 2026-10-21) (recheck failed 2026-10-22) (recheck failed 2026-10-23) (recheck failed 2026-10-23) (recheck failed 2026-10-24) (recheck failed 2026-10-25) (recheck failed 2026-10-26) (recheck failed 2026-10-27) (recheck failed 2026-10-27) (recheck failed 2026-10-28) (recheck failed 2026-10-29) (recheck failed 2026-10-30) (recheck failed 2026-10-30) (recheck failed 2026-10-31) (recheck failed 2026-11-01) (recheck failed 2026-11-02) (recheck failed 2026-11-03) (recheck failed 2026-11-03) (recheck failed 2026-11-03) (recheck failed 2026-11-04) (recheck failed 2026-11-05) (recheck failed 2026-11-06) (recheck failed 2026-11-07) (recheck failed 2026-11-08) (recheck failed 2026-11-09) (recheck failed 2026-11-10) (recheck failed 2026-11-10) (recheck failed 2026-11-10) (recheck failed 2026-11-11) (recheck failed 2026-11-12) (recheck failed 2026-11-13) (recheck failed 2026-11-14) (recheck failed 2026-11-15) (recheck failed 2026-11-16) (recheck failed 2026-11-17) (recheck failed 2026-11-18) (recheck failed 2026-11-18) (recheck failed 2026-11-19) (recheck failed 2026-11-20) (recheck failed 2026-11-21) (recheck failed 2026-11-22) (recheck failed 2026-11-23) (recheck failed 2026-11-24) (recheck failed 2026-11-24) (recheck failed 2026-11-25) (recheck failed 2026-11-26) (recheck failed 2026-11-27) (recheck failed 2026-11-28) (recheck failed 2026-11-29) (recheck failed 2026-12-01) (recheck failed 2026-12-01) (recheck failed 2026-12-01) (recheck failed 2026-12-02) (recheck failed 2026-12-03) (recheck failed 2026-12-03) (recheck failed 2026-12-04) (recheck failed 2026-12-05) (recheck failed 2026-12-06) (recheck failed 2026-12-07) (recheck failed 2026-12-08) (recheck failed 2026-12-09) (recheck failed 2026-12-10) (recheck failed 2026-12-11) (recheck failed 2026-12-12) (recheck failed 2026-12-13) (recheck failed 2026-12-14) (recheck failed 2026-12-15) (recheck failed 2026-12-15) (recheck failed 2026-12-15) (recheck failed 2026-12-16) (recheck failed 2026-12-16) (recheck failed 2026-12-17) (recheck failed 2026-12-18) (recheck failed 2026-12-19) (recheck failed 2026-12-20) (recheck failed 2026-12-21) (recheck failed 2026-12-22) (recheck failed 2026-12-23) (recheck failed 2026-12-24) (recheck failed 2026-12-25) (recheck failed 2026-12-26) (recheck failed 2026-12-27) (recheck failed 2026-12-29) (recheck failed 2026-12-29)"
+        "v": "Board API · checked 2026-09-27 (recheck failed 2026-09-28) (recheck failed 2026-09-29) (recheck failed 2026-09-30) (recheck failed 2026-09-30) (recheck failed 2026-09-30) (recheck failed 2026-10-01) (recheck failed 2026-10-01) (recheck failed 2026-10-01) (recheck failed 2026-10-02) (recheck failed 2026-10-03) (recheck failed 2026-10-04) (recheck failed 2026-10-05) (recheck failed 2026-10-05) (recheck failed 2026-10-06) (recheck failed 2026-10-06) (recheck failed 2026-10-07) (recheck failed 2026-10-07) (recheck failed 2026-10-08) (recheck failed 2026-10-08) (recheck failed 2026-10-08) (recheck failed 2026-10-09) (recheck failed 2026-10-10) (recheck failed 2026-10-11) (recheck failed 2026-10-12) (recheck failed 2026-10-13) (recheck failed 2026-10-14) (recheck failed 2026-10-14) (recheck failed 2026-10-14) (recheck failed 2026-10-15) (recheck failed 2026-10-16) (recheck failed 2026-10-17) (recheck failed 2026-10-18) (recheck failed 2026-10-19) (recheck failed 2026-10-20) (recheck failed 2026-10-21) (recheck failed 2026-10-22) (recheck failed 2026-10-23) (recheck failed 2026-10-23) (recheck failed 2026-10-24) (recheck failed 2026-10-25) (recheck failed 2026-10-26) (recheck failed 2026-10-27) (recheck failed 2026-10-27) (recheck failed 2026-10-28) (recheck failed 2026-10-29) (recheck failed 2026-10-30) (recheck failed 2026-10-30) (recheck failed 2026-10-31) (recheck failed 2026-11-01) (recheck failed 2026-11-02) (recheck failed 2026-11-03) (recheck failed 2026-11-03) (recheck failed 2026-11-03) (recheck failed 2026-11-04) (recheck failed 2026-11-05) (recheck failed 2026-11-06) (recheck failed 2026-11-07) (recheck failed 2026-11-08) (recheck failed 2026-11-09) (recheck failed 2026-11-10) (recheck failed 2026-11-10) (recheck failed 2026-11-10) (recheck failed 2026-11-11) (recheck failed 2026-11-12) (recheck failed 2026-11-13) (recheck failed 2026-11-14) (recheck failed 2026-11-15) (recheck failed 2026-11-16) (recheck failed 2026-11-17) (recheck failed 2026-11-18) (recheck failed 2026-11-18) (recheck failed 2026-11-19) (recheck failed 2026-11-20) (recheck failed 2026-11-21) (recheck failed 2026-11-22) (recheck failed 2026-11-23) (recheck failed 2026-11-24) (recheck failed 2026-11-24) (recheck failed 2026-11-25) (recheck failed 2026-11-26) (recheck failed 2026-11-27) (recheck failed 2026-11-28) (recheck failed 2026-11-29) (recheck failed 2026-12-01) (recheck failed 2026-12-01) (recheck failed 2026-12-01) (recheck failed 2026-12-02) (recheck failed 2026-12-03) (recheck failed 2026-12-03) (recheck failed 2026-12-04) (recheck failed 2026-12-05) (recheck failed 2026-12-06) (recheck failed 2026-12-07) (recheck failed 2026-12-08) (recheck failed 2026-12-09) (recheck failed 2026-12-10) (recheck failed 2026-12-11) (recheck failed 2026-12-12) (recheck failed 2026-12-13) (recheck failed 2026-12-14) (recheck failed 2026-12-15) (recheck failed 2026-12-15) (recheck failed 2026-12-15) (recheck failed 2026-12-16) (recheck failed 2026-12-16) (recheck failed 2026-12-17) (recheck failed 2026-12-18) (recheck failed 2026-12-19) (recheck failed 2026-12-20) (recheck failed 2026-12-21) (recheck failed 2026-12-22) (recheck failed 2026-12-23) (recheck failed 2026-12-24) (recheck failed 2026-12-25) (recheck failed 2026-12-26) (recheck failed 2026-12-27) (recheck failed 2026-12-29) (recheck failed 2026-12-29) (recheck failed 2026-12-29)"
       },
       "referral": {
         "level": "pending",
@@ -5972,70 +5972,6 @@
       "kind": "pm"
     },
     {
-      "co": "Klaviyo",
-      "role": "Lead Product Data Scientist, Agents",
-      "loc": "Boston, MA",
-      "track": "new",
-      "trackLabel": "New find",
-      "extraTrack": "",
-      "score": null,
-      "domain": null,
-      "comp": "Not posted",
-      "compFit": null,
-      "tier": "",
-      "url": "https://www.klaviyo.com/careers/jobs/8048082003?gh_jid=8048082003",
-      "posted": "2026-10-30",
-      "note": "Auto-discovered on Klaviyo's job board 2026-10-30. Not yet scored — review fit, comp, and referral path.",
-      "verify": {
-        "type": "greenhouse",
-        "token": "klaviyo",
-        "id": "8048082003"
-      },
-      "status": {
-        "live": true,
-        "v": "Live (closing? unconfirmed) · 2026-12-29"
-      },
-      "referral": {
-        "level": "pending",
-        "text": ""
-      },
-      "discovered": true,
-      "isNew": true,
-      "kind": "ds"
-    },
-    {
-      "co": "Klaviyo",
-      "role": "Lead Product Data Scientist, Forecasting",
-      "loc": "Boston, MA",
-      "track": "new",
-      "trackLabel": "New find",
-      "extraTrack": "",
-      "score": null,
-      "domain": null,
-      "comp": "Not posted",
-      "compFit": null,
-      "tier": "",
-      "url": "https://www.klaviyo.com/careers/jobs/8048080003?gh_jid=8048080003",
-      "posted": "2026-10-30",
-      "note": "Auto-discovered on Klaviyo's job board 2026-10-30. Not yet scored — review fit, comp, and referral path.",
-      "verify": {
-        "type": "greenhouse",
-        "token": "klaviyo",
-        "id": "8048080003"
-      },
-      "status": {
-        "live": true,
-        "v": "Live (closing? unconfirmed) · 2026-12-29"
-      },
-      "referral": {
-        "level": "pending",
-        "text": ""
-      },
-      "discovered": true,
-      "isNew": true,
-      "kind": "ds"
-    },
-    {
       "co": "Reddit",
       "role": "Senior Staff Applied Scientist, Science Platform",
       "loc": "Remote - United States",
@@ -8958,6 +8894,38 @@
       "tier": "Private - enterprise AI SaaS",
       "pinned": true,
       "source": "12/29 sweep",
+      "discovered": "2026-12-29",
+      "isNew": true
+    },
+    {
+      "co": "Russell Tobin (recruiting agency)",
+      "role": "Intuit (Credit Karma consumer) - Senior Data Scientist L3, IC contract",
+      "loc": "Remote (West Coast)",
+      "url": "https://www.linkedin.com/messaging/",
+      "note": "Agency contract via Rajdeep Singh (Russell Tobin). Credit Karma consumer group, backfill; SQL pipelines + A/B testing; contract through Jul/Aug with possible extension. Earliest start Feb 1 (Intuit 6-month rehire cooldown from 7/31).",
+      "app": {
+        "stage": "passed",
+        "since": "2026-12-29",
+        "note": "Screen 12/29: both sides agreed not to submit - level (IC L3) and rate (~$95/hr max vs ~$150/hr target) too low. Rajdeep to reach out for L5 IC or manager roles."
+      },
+      "status": {
+        "live": true,
+        "v": "Passed"
+      },
+      "referral": {
+        "level": "none",
+        "text": "Agency recruiter: Rajdeep Singh (Russell Tobin)"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 6.0,
+      "domain": 3,
+      "comp": "$85-88/hr W-2 (stretch ~$95)",
+      "compFit": null,
+      "tier": "Agency",
+      "pinned": true,
+      "source": "LinkedIn 12/28",
       "discovered": "2026-12-29",
       "isNew": true
     }
