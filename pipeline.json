@@ -5317,13 +5317,13 @@
       "url": "https://job-boards.greenhouse.io/calm/jobs/8991285002",
       "note": "Head of the DS function partnering with product, eng, growth marketing, finance: experimentation, causal measurement, predictive modeling on 10+ yrs of subscription user data. 8+ yrs, 3+ managing DS teams. Posted 12/17. Consumer subscription monetization = wedge.",
       "app": {
-        "stage": "to-apply",
+        "stage": "applied",
         "since": "2026-12-29",
-        "note": "Referral first."
+        "note": "Applied 12/29 (before referral). Asking Sarah Melling (People Ops & Talent, 2nd, not known) to flag it."
       },
       "status": {
         "live": true,
-        "v": "To apply - referral first"
+        "v": "Applied"
       },
       "referral": {
         "level": "cold",
