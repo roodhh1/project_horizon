@@ -115,7 +115,7 @@
       },
       "status": {
         "live": false,
-        "v": "LinkedIn: closed · checked 2026-12-29"
+        "v": "LinkedIn: closed · checked 2026-12-29 (recheck failed 2026-12-29)"
       },
       "referral": {
         "level": "bridge",
@@ -1645,38 +1645,6 @@
       }
     },
     {
-      "co": "Reddit",
-      "role": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
-      "loc": "Remote - United States",
-      "track": "new",
-      "trackLabel": "New find",
-      "extraTrack": "",
-      "score": null,
-      "domain": null,
-      "comp": "Not posted",
-      "compFit": null,
-      "tier": "",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
-      "posted": "2026-07-17",
-      "note": "Auto-discovered on Reddit's job board 2026-07-20. Not yet scored — review fit, comp, and referral path.",
-      "verify": {
-        "type": "greenhouse",
-        "token": "reddit",
-        "id": "8072076"
-      },
-      "status": {
-        "live": true,
-        "v": "Live (closing? unconfirmed) · 2026-12-29"
-      },
-      "referral": {
-        "level": "pending",
-        "text": ""
-      },
-      "discovered": true,
-      "isNew": true,
-      "kind": "ds"
-    },
-    {
       "co": "Netflix",
       "role": "Sr. Data Science Manager, Member & Algo Intelligence DSE",
       "loc": "Los Gatos, CA (or remote US)",
@@ -2909,7 +2877,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-09-27 (recheck failed 2026-09-28) (recheck failed 2026-09-29) (recheck failed 2026-09-30) (recheck failed 2026-09-30) (recheck failed 2026-09-30) (recheck failed 2026-10-01) (recheck failed 2026-10-01) (recheck failed 2026-10-01) (recheck failed 2026-10-02) (recheck failed 2026-10-03) (recheck failed 2026-10-04) (recheck failed 2026-10-05) (recheck failed 2026-10-05) (recheck failed 2026-10-06) (recheck failed 2026-10-06) (recheck failed 2026-10-07) (recheck failed 2026-10-07) (recheck failed 2026-10-08) (recheck failed 2026-10-08) (recheck failed 2026-10-08) (recheck failed 2026-10-09) (recheck failed 2026-10-10) (recheck failed 2026-10-11) (recheck failed 2026-10-12) (recheck failed 2026-10-13) (recheck failed 2026-10-14) (recheck failed 2026-10-14) (recheck failed 2026-10-14) (recheck failed 2026-10-15) (recheck failed 2026-10-16) (recheck failed 2026-10-17) (recheck failed 2026-10-18) (recheck failed 2026-10-19) (recheck failed 2026-10-20) (recheck failed 2026-10-21) (recheck failed 2026-10-22) (recheck failed 2026-10-23) (recheck failed 2026-10-23) (recheck failed 2026-10-24) (recheck failed 2026-10-25) (recheck failed 2026-10-26) (recheck failed 2026-10-27) (recheck failed 2026-10-27) (recheck failed 2026-10-28) (recheck failed 2026-10-29) (recheck failed 2026-10-30) (recheck failed 2026-10-30) (recheck failed 2026-10-31) (recheck failed 2026-11-01) (recheck failed 2026-11-02) (recheck failed 2026-11-03) (recheck failed 2026-11-03) (recheck failed 2026-11-03) (recheck failed 2026-11-04) (recheck failed 2026-11-05) (recheck failed 2026-11-06) (recheck failed 2026-11-07) (recheck failed 2026-11-08) (recheck failed 2026-11-09) (recheck failed 2026-11-10) (recheck failed 2026-11-10) (recheck failed 2026-11-10) (recheck failed 2026-11-11) (recheck failed 2026-11-12) (recheck failed 2026-11-13) (recheck failed 2026-11-14) (recheck failed 2026-11-15) (recheck failed 2026-11-16) (recheck failed 2026-11-17) (recheck failed 2026-11-18) (recheck failed 2026-11-18) (recheck failed 2026-11-19) (recheck failed 2026-11-20) (recheck failed 2026-11-21) (recheck failed 2026-11-22) (recheck failed 2026-11-23) (recheck failed 2026-11-24) (recheck failed 2026-11-24) (recheck failed 2026-11-25) (recheck failed 2026-11-26) (recheck failed 2026-11-27) (recheck failed 2026-11-28) (recheck failed 2026-11-29) (recheck failed 2026-12-01) (recheck failed 2026-12-01) (recheck failed 2026-12-01) (recheck failed 2026-12-02) (recheck failed 2026-12-03) (recheck failed 2026-12-03) (recheck failed 2026-12-04) (recheck failed 2026-12-05) (recheck failed 2026-12-06) (recheck failed 2026-12-07) (recheck failed 2026-12-08) (recheck failed 2026-12-09) (recheck failed 2026-12-10) (recheck failed 2026-12-11) (recheck failed 2026-12-12) (recheck failed 2026-12-13) (recheck failed 2026-12-14) (recheck failed 2026-12-15) (recheck failed 2026-12-15) (recheck failed 2026-12-15) (recheck failed 2026-12-16) (recheck failed 2026-12-16) (recheck failed 2026-12-17) (recheck failed 2026-12-18) (recheck failed 2026-12-19) (recheck failed 2026-12-20) (recheck failed 2026-12-21) (recheck failed 2026-12-22) (recheck failed 2026-12-23) (recheck failed 2026-12-24) (recheck failed 2026-12-25) (recheck failed 2026-12-26) (recheck failed 2026-12-27) (recheck failed 2026-12-29)"
+        "v": "Board API · checked 2026-09-27 (recheck failed 2026-09-28) (recheck failed 2026-09-29) (recheck failed 2026-09-30) (recheck failed 2026-09-30) (recheck failed 2026-09-30) (recheck failed 2026-10-01) (recheck failed 2026-10-01) (recheck failed 2026-10-01) (recheck failed 2026-10-02) (recheck failed 2026-10-03) (recheck failed 2026-10-04) (recheck failed 2026-10-05) (recheck failed 2026-10-05) (recheck failed 2026-10-06) (recheck failed 2026-10-06) (recheck failed 2026-10-07) (recheck failed 2026-10-07) (recheck failed 2026-10-08) (recheck failed 2026-10-08) (recheck failed 2026-10-08) (recheck failed 2026-10-09) (recheck failed 2026-10-10) (recheck failed 2026-10-11) (recheck failed 2026-10-12) (recheck failed 2026-10-13) (recheck failed 2026-10-14) (recheck failed 2026-10-14) (recheck failed 2026-10-14) (recheck failed 2026-10-15) (recheck failed 2026-10-16) (recheck failed 2026-10-17) (recheck failed 2026-10-18) (recheck failed 2026-10-19) (recheck failed 2026-10-20) (recheck failed 2026-10-21) (recheck failed 2026-10-22) (recheck failed 2026-10-23) (recheck failed 2026-10-23) (recheck failed 2026-10-24) (recheck failed 2026-10-25) (recheck failed 2026-10-26) (recheck failed 2026-10-27) (recheck failed 2026-10-27) (recheck failed 2026-10-28) (recheck failed 2026-10-29) (recheck failed 2026-10-30) (recheck failed 2026-10-30) (recheck failed 2026-10-31) (recheck failed 2026-11-01) (recheck failed 2026-11-02) (recheck failed 2026-11-03) (recheck failed 2026-11-03) (recheck failed 2026-11-03) (recheck failed 2026-11-04) (recheck failed 2026-11-05) (recheck failed 2026-11-06) (recheck failed 2026-11-07) (recheck failed 2026-11-08) (recheck failed 2026-11-09) (recheck failed 2026-11-10) (recheck failed 2026-11-10) (recheck failed 2026-11-10) (recheck failed 2026-11-11) (recheck failed 2026-11-12) (recheck failed 2026-11-13) (recheck failed 2026-11-14) (recheck failed 2026-11-15) (recheck failed 2026-11-16) (recheck failed 2026-11-17) (recheck failed 2026-11-18) (recheck failed 2026-11-18) (recheck failed 2026-11-19) (recheck failed 2026-11-20) (recheck failed 2026-11-21) (recheck failed 2026-11-22) (recheck failed 2026-11-23) (recheck failed 2026-11-24) (recheck failed 2026-11-24) (recheck failed 2026-11-25) (recheck failed 2026-11-26) (recheck failed 2026-11-27) (recheck failed 2026-11-28) (recheck failed 2026-11-29) (recheck failed 2026-12-01) (recheck failed 2026-12-01) (recheck failed 2026-12-01) (recheck failed 2026-12-02) (recheck failed 2026-12-03) (recheck failed 2026-12-03) (recheck failed 2026-12-04) (recheck failed 2026-12-05) (recheck failed 2026-12-06) (recheck failed 2026-12-07) (recheck failed 2026-12-08) (recheck failed 2026-12-09) (recheck failed 2026-12-10) (recheck failed 2026-12-11) (recheck failed 2026-12-12) (recheck failed 2026-12-13) (recheck failed 2026-12-14) (recheck failed 2026-12-15) (recheck failed 2026-12-15) (recheck failed 2026-12-15) (recheck failed 2026-12-16) (recheck failed 2026-12-16) (recheck failed 2026-12-17) (recheck failed 2026-12-18) (recheck failed 2026-12-19) (recheck failed 2026-12-20) (recheck failed 2026-12-21) (recheck failed 2026-12-22) (recheck failed 2026-12-23) (recheck failed 2026-12-24) (recheck failed 2026-12-25) (recheck failed 2026-12-26) (recheck failed 2026-12-27) (recheck failed 2026-12-29) (recheck failed 2026-12-29)"
       },
       "referral": {
         "level": "pending",
@@ -5111,12 +5079,12 @@
       "source": "10/12 sweep (LinkedIn)",
       "status": {
         "live": true,
-        "v": "To apply - referral first"
+        "v": "Rejected"
       },
       "app": {
-        "stage": "applied",
-        "since": "2026-10-13",
-        "note": "Applied 10/13 via Keti referral link; Keti also emailing recruiter."
+        "stage": "rejected",
+        "since": "2026-12-20",
+        "note": "Rejected 12/20 (Amex careers email, req 26014872)."
       },
       "referral": {
         "level": "warm",
@@ -5143,12 +5111,12 @@
       "source": "Keti (Amex) via Givi 10/12",
       "status": {
         "live": true,
-        "v": "Applied"
+        "v": "Rejected"
       },
       "app": {
-        "stage": "applied",
-        "since": "2026-10-13",
-        "note": "Applied 10/13 (req 26014807). Ask Keti if she can also refer/flag this one."
+        "stage": "rejected",
+        "since": "2026-12-20",
+        "note": "Rejected 12/20 (Amex careers email, req 26014807)."
       },
       "referral": {
         "level": "warm",
@@ -5292,13 +5260,13 @@
       "url": "https://www.linkedin.com/jobs/view/4478142801",
       "note": "12+ yrs, 5+ managing managers (gap). $223-359K.",
       "app": {
-        "stage": "closed",
-        "since": "2026-12-01",
-        "note": "Went quiet: recruiter screen w/ Alice 10/22, followed up 10/26, no reply. Closed 12/1."
+        "stage": "in-process",
+        "since": "2026-12-22",
+        "note": "Reopened: new recruiter Patrick Watson (took over from Alice) said HM Michael Wexler is prioritizing NYC-local candidates. Rodrigo replied 12/22 that he's open to relocating to NYC; Patrick to revisit with Michael. Waiting on reply."
       },
       "status": {
         "live": true,
-        "v": "In Process"
+        "v": "In process - awaiting HM decision"
       },
       "referral": {
         "level": "referred",
@@ -6025,7 +5993,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-29"
+        "v": "Live (closing? unconfirmed) · 2026-12-29"
       },
       "referral": {
         "level": "pending",
@@ -6057,7 +6025,7 @@
       },
       "status": {
         "live": true,
-        "v": "Board API · checked 2026-12-29"
+        "v": "Live (closing? unconfirmed) · 2026-12-29"
       },
       "referral": {
         "level": "pending",
@@ -8298,7 +8266,7 @@
       "app": {
         "stage": "applied",
         "since": "2026-12-15",
-        "note": "Applied 12/15 (before referral). Asking Thomas Qin (PM @ Poshmark, ex-CK colleague, 1st) to flag to recruiter/HM."
+        "note": "Applied 12/15 (before referral). Asking Thomas Qin (PM @ Poshmark, ex-CK colleague, 1st) to flag to recruiter/HM. 12/15 Ashby confirmation. 12/17: Thomas agreed to flag it."
       },
       "status": {
         "live": true,
@@ -8640,6 +8608,358 @@
       "discovered": true,
       "isNew": true,
       "kind": "ds"
+    },
+    {
+      "co": "RevenueCat",
+      "role": "Director of Data Science",
+      "loc": "Remote (Americas)",
+      "url": "https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0",
+      "note": "Reports to VP Product; build DS team from a few senior DSs. LTV, churn/conversion propensity, price/offer optimization, credit risk, fraud. Series C subscription-monetization infra.",
+      "app": {
+        "stage": "applied",
+        "since": "2026-12-21",
+        "note": "Applied 12/21 (Ashby confirmation). Interviews expected to start mid/late Jan. Prep gap: production real-time scoring vs decision models."
+      },
+      "status": {
+        "live": true,
+        "v": "Applied"
+      },
+      "referral": {
+        "level": "none",
+        "text": "No warm path yet"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 8.2,
+      "domain": 4,
+      "comp": "$317K + equity",
+      "compFit": null,
+      "tier": "Private - Series C",
+      "pinned": true,
+      "source": "Rodrigo 12/21",
+      "discovered": "2026-12-21",
+      "isNew": true
+    },
+    {
+      "co": "Thatch",
+      "role": "Head of Data",
+      "loc": "SF / NY / Austin / Remote US",
+      "url": "https://thatch.com/jobs/5505549008?gh_jid=5505549008",
+      "note": "Health-benefits fintech (ICHRA). Head of Data. Rodrigo flagged as a top choice.",
+      "app": {
+        "stage": "applied",
+        "since": "2026-12-18",
+        "note": "Applied 12/18 (LinkedIn/Greenhouse). Top-choice note drafted 12/18."
+      },
+      "status": {
+        "live": true,
+        "v": "Applied"
+      },
+      "referral": {
+        "level": "none",
+        "text": "No warm path yet"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 8.0,
+      "domain": 4,
+      "comp": "Not posted",
+      "compFit": null,
+      "tier": "Private - benefits fintech",
+      "pinned": true,
+      "source": "Rodrigo 12/18",
+      "discovered": "2026-12-18",
+      "isNew": true
+    },
+    {
+      "co": "Monarch Money",
+      "role": "Product Manager (Senior/Staff/Principal)",
+      "loc": "Remote US",
+      "url": "https://jobs.ashbyhq.com/monarchmoney/827aa0b5-9b7b-4527-974d-a1984c539612",
+      "note": "PM role (AI + Aggregation areas), asks 5+ yrs PM. Pivot experiment.",
+      "app": {
+        "stage": "rejected",
+        "since": "2026-12-24",
+        "note": "Applied 12/22 (Ashby); rejected 12/24. DS-to-PM pivot test."
+      },
+      "status": {
+        "live": true,
+        "v": "Rejected"
+      },
+      "referral": {
+        "level": "warm",
+        "text": "Bennett Blank / José Martínez Cerón (1st) know co-founder Jon Sutherland"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 6.5,
+      "domain": 4,
+      "comp": "$180-275K",
+      "compFit": null,
+      "tier": "Private - consumer fintech",
+      "pinned": true,
+      "source": "Rodrigo 12/22",
+      "discovered": "2026-12-24",
+      "isNew": true
+    },
+    {
+      "co": "Accordion",
+      "role": "Director of Data Science & Strategy",
+      "loc": "Multi-city US incl. SF / NY",
+      "url": "https://job-boards.greenhouse.io/accordion/jobs/8406041",
+      "note": "Private-equity value-creation consulting firm; DS & strategy for PE portfolio companies.",
+      "app": {
+        "stage": "applied",
+        "since": "2026-12-19",
+        "note": "Applied 12/19 (Greenhouse). Note: PE-consulting shape (off target lane)."
+      },
+      "status": {
+        "live": true,
+        "v": "Applied"
+      },
+      "referral": {
+        "level": "none",
+        "text": "No warm path yet"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 6.0,
+      "domain": 2,
+      "comp": "Not posted",
+      "compFit": null,
+      "tier": "Private - PE consulting",
+      "pinned": true,
+      "source": "Rodrigo 12/19",
+      "discovered": "2026-12-19",
+      "isNew": true
+    },
+    {
+      "co": "Gilead Sciences",
+      "role": "Director, Marketing Sciences",
+      "loc": "Foster City, CA",
+      "url": "https://gilead.wd1.myworkdayjobs.com/",
+      "note": "Pharma marketing sciences (likely MMM/attribution) - historically \"no clear fit\" lane.",
+      "app": {
+        "stage": "applied",
+        "since": "2026-12-21",
+        "note": "Workday shows 1 pending task (12/21 email \"Action Required\") - finish it or the app may not count. Marketing-science role = off-wedge."
+      },
+      "status": {
+        "live": true,
+        "v": "Applied - action required"
+      },
+      "referral": {
+        "level": "none",
+        "text": "No warm path yet"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 5.5,
+      "domain": 2,
+      "comp": "Not posted",
+      "compFit": null,
+      "tier": "Public - biopharma",
+      "pinned": true,
+      "source": "Rodrigo 12/21",
+      "discovered": "2026-12-21",
+      "isNew": true
+    },
+    {
+      "co": "Axial Search (recruiting agency)",
+      "role": "Director, Data Science",
+      "loc": "Unknown",
+      "url": "https://axialsearch.com/",
+      "note": "Search-firm posting; client TBC.",
+      "app": {
+        "stage": "applied",
+        "since": "2026-12-17",
+        "note": "Applied 12/17 via Axial Search (search firm DB; client undisclosed)."
+      },
+      "status": {
+        "live": true,
+        "v": "Applied"
+      },
+      "referral": {
+        "level": "none",
+        "text": "Agency"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 6.0,
+      "domain": 3,
+      "comp": "Not posted",
+      "compFit": null,
+      "tier": "Agency",
+      "pinned": true,
+      "source": "Rodrigo 12/17",
+      "discovered": "2026-12-17",
+      "isNew": true
+    },
+    {
+      "co": "Russell Tobin (recruiting agency)",
+      "role": "Client role TBC",
+      "loc": "TBC",
+      "url": "https://www.linkedin.com/messaging/",
+      "note": "Agency outreach via LinkedIn 12/28.",
+      "app": {
+        "stage": "in-process",
+        "since": "2026-12-29",
+        "note": "Recruiter (Rajdeep Singh, Russell Tobin) call 12/29 9am PT on MS Teams; shortlisting deadline. Client/role TBC after call."
+      },
+      "status": {
+        "live": true,
+        "v": "Recruiter screen 12/29"
+      },
+      "referral": {
+        "level": "none",
+        "text": "Agency recruiter: Rajdeep Singh (Russell Tobin)"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 6.0,
+      "domain": 3,
+      "comp": "TBC",
+      "compFit": null,
+      "tier": "Agency",
+      "pinned": true,
+      "source": "LinkedIn 12/28",
+      "discovered": "2026-12-29",
+      "isNew": true
+    },
+    {
+      "co": "Consulting company (Mexico City)",
+      "role": "AI-focused leadership role",
+      "loc": "Mexico City (relocation)",
+      "url": "https://www.linkedin.com/",
+      "note": "AI-focused role at a consulting firm in CDMX. Company name not recorded yet.",
+      "app": {
+        "stage": "in-process",
+        "since": "2026-12-22",
+        "note": "Intro call ~12/22. Needs relocation to CDMX. Level/band unknown; target ask MXN 220-280K/mo gross base (Director)."
+      },
+      "status": {
+        "live": true,
+        "v": "Intro call done"
+      },
+      "referral": {
+        "level": "none",
+        "text": "Direct"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 6.0,
+      "domain": 3,
+      "comp": "TBC (MXN)",
+      "compFit": null,
+      "tier": "Private - consulting",
+      "pinned": true,
+      "source": "Rodrigo 12/22",
+      "discovered": "2026-12-22",
+      "isNew": true
+    },
+    {
+      "co": "Calm",
+      "role": "Director, Data Science",
+      "loc": "Remote US",
+      "url": "https://job-boards.greenhouse.io/calm/jobs/8991285002",
+      "note": "Head of the DS function partnering with product, eng, growth marketing, finance: experimentation, causal measurement, predictive modeling on 10+ yrs of subscription user data. 8+ yrs, 3+ managing DS teams. Posted 12/17. Consumer subscription monetization = wedge.",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-29",
+        "note": "Referral first."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "<b>Abhishek Kumar</b> (Head of Product, Calm Sleep, ex-LinkedIn, 2nd) - linkedin.com/in/abhishekkumarli; <b>Hannah Parker</b> (Product Analytics, 2nd) - linkedin.com/in/hannahdparker; <b>Sarah Melling</b> (People Ops & Talent, 2nd) - linkedin.com/in/sarah-melling-sphr-a539285"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 8.1,
+      "domain": 4,
+      "comp": "$205-315K base",
+      "compFit": null,
+      "tier": "Private - consumer subscription",
+      "pinned": true,
+      "source": "12/29 sweep",
+      "discovered": "2026-12-29",
+      "isNew": true
+    },
+    {
+      "co": "SoundCloud",
+      "role": "Director - Data Science & Analytics",
+      "loc": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4504147599/",
+      "note": "Reports to CTO; ~16 DS/analysts embedded across Eng + Product; personalization, communities, creator/fan growth. 7+ yrs, 4+ managing. 69 applicants. NY-based; comp below run-rate.",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-29",
+        "note": "Referral first."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "No DS-side path. <b>Devi M.</b> (Chief Growth & Marketing Officer, 2nd) - linkedin.com/in/devimahadevia; <b>Oleh Zaychenko</b> (Principal PM, 2nd) - linkedin.com/in/olehzaychenko"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 7.4,
+      "domain": 3,
+      "comp": "$230-270K base",
+      "compFit": null,
+      "tier": "Private - consumer music",
+      "pinned": true,
+      "source": "12/29 sweep",
+      "discovered": "2026-12-29",
+      "isNew": true
+    },
+    {
+      "co": "Workato",
+      "role": "Director of Product Data and Analytics",
+      "loc": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4426308031/",
+      "note": "Leads Analytics Engineering + Product Analytics; AI/orchestration adoption, expansion analytics; works with Product leadership. 10+ yrs. 200+ applicants. Enterprise SaaS (off fintech, but product-analytics + AI exposure).",
+      "app": {
+        "stage": "to-apply",
+        "since": "2026-12-29",
+        "note": "Referral first."
+      },
+      "status": {
+        "live": true,
+        "v": "To apply - referral first"
+      },
+      "referral": {
+        "level": "cold",
+        "text": "Thin. <b>Parvathy M.</b> (Talent Acquisition, 2nd) - linkedin.com/in/parvathy-vikram-menon; <b>Iekansh Sharma</b> (Staff Analytics Eng, 2nd)"
+      },
+      "track": "domain",
+      "trackLabel": "Domain-strong",
+      "extraTrack": "",
+      "score": 7.0,
+      "domain": 3,
+      "comp": "Not posted",
+      "compFit": null,
+      "tier": "Private - enterprise AI SaaS",
+      "pinned": true,
+      "source": "12/29 sweep",
+      "discovered": "2026-12-29",
+      "isNew": true
     }
   ]
 }
