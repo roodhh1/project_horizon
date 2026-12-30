@@ -5413,17 +5413,17 @@
       "url": "https://www.sofi.com/careers/job/?gh_jid=8244022003",
       "note": "Credit risk leadership for SoFi student lending. Gap: asks 8+ yrs in a credit/lending business (his lending exposure: CK 5 Days Early, consumer lending analytics). Prior SoFi history: Sr Mgr DS (SIPS) process with recruiter Justin Grulke reached onsite in Sep 2026 before the req closed.",
       "app": {
-        "stage": "to-apply",
-        "since": "2026-12-29",
-        "note": "Emailed Justin Grulke (SoFi Sr Technical Recruiter) 12/29 asking for fit view / consideration / intro to lead recruiter. Not applied yet: wait for Justin; if no reply, apply ~Jan 4."
+        "stage": "applied",
+        "since": "2026-12-30",
+        "note": "Applied 12/30 (Greenhouse confirmation). Justin Grulke replied 12/30: his team doesn't support this req, he's passing the resume to the responsible recruiter and encouraged applying; Rodrigo replied same day. Light follow-up to Justin ~Tue Jan 12 if no word."
       },
       "status": {
         "live": true,
-        "v": "To apply - awaiting recruiter reply"
+        "v": "Applied"
       },
       "referral": {
         "level": "warm",
-        "text": "<b>Justin Grulke</b> (SoFi Sr Technical Recruiter; ran his Sep 2026 SIPS process) - emailed 12/29"
+        "text": "<b>Justin Grulke</b> (SoFi Sr Technical Recruiter) - forwarding resume to the responsible recruiter (12/30)"
       },
       "track": "domain",
       "trackLabel": "Domain-strong",
